@@ -13,7 +13,7 @@
     <meta-data android:name="com.oculus.handtracking.frequency" android:value="MAX" />
     <meta-data android:name="com.oculus.ossplash.background" android:value="black" />
     <meta-data android:name="com.oculus.telemetry.project_guid" android:value="2f07d800-88c1-4ee3-bb5a-968b6c53be6f" />
-    <meta-data android:name="com.oculus.supportedDevices" android:value="quest|questpro|quest3|quest3s" tools:replace="android:value" />
+    <meta-data android:name="com.oculus.supportedDevices" android:value="questpro|quest3|quest3s" tools:replace="android:value" />
   </application>
   <uses-feature android:name="android.hardware.vr.headtracking" android:version="1" android:required="true" />
   <uses-feature android:name="oculus.software.handtracking" android:required="false" />
