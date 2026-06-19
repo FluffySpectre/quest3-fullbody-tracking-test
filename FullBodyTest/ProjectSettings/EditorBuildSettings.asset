@@ -6,8 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Samples/Meta XR Movement SDK/203.0.0/Body Tracking Samples/Scenes/MovementBody.unity
-    guid: d707936252ce4564e857133f9d24167d
+    path: Assets/Scenes/MovementBodySample.unity
+    guid: 4f7efb52416974e3b87e919ca31ca8e3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b3ba7e1cfbb5443ce8b8a6ead7be1367, type: 2}
